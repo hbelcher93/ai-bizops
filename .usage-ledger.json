@@ -1,0 +1,8 @@
+[
+  {
+    "month": "2025-12",
+    "tenantId": "acme",
+    "requests": 4,
+    "tokensApprox": 1193
+  }
+]

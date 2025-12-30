@@ -1,0 +1,17 @@
+[
+  {
+    "id": "acme",
+    "name": "Acme Plumbing",
+    "plan": "Pro"
+  },
+  {
+    "id": "luna",
+    "name": "Luna Bakery",
+    "plan": "Business"
+  },
+  {
+    "id": "nimbus",
+    "name": "Nimbus Fitness",
+    "plan": "Business"
+  }
+]
